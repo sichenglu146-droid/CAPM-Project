@@ -1,0 +1,7 @@
+Date,AAPL,JPM,JNJ,XOM,PG,AMZN,CAT,GOOGL,NEE,PLD,^SP500TR,rf_daily
+2024-10-01,True,True,True,True,True,True,True,True,True,True,True,False
+2024-10-14,False,False,False,False,False,False,False,False,False,False,False,True
+2024-11-11,False,False,False,False,False,False,False,False,False,False,False,True
+2025-10-13,False,False,False,False,False,False,False,False,False,False,False,True
+2025-11-11,False,False,False,False,False,False,False,False,False,False,False,True
+2026-10-12,False,False,False,False,False,False,False,False,False,False,False,True
