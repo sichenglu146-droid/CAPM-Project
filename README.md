@@ -2,7 +2,7 @@
 
 ## Description
 
-This project estimates how ten selected U.S. stocks co-move with the S&P 500 Total Return Index using the Capital Asset Pricing Model (CAPM). It compares market betas and alphas, checks regression residuals, and describes how beta estimates vary across rolling windows. The work is a focused student analysis, not a representative sample of the U.S. stock market.
+This project estimates how ten selected U.S. stocks co-move with the S&P 500 Total Return Index using the Capital Asset Pricing Model (CAPM). It compares market betas and alphas, checks regression residuals, and describes how beta estimates vary across rolling windows. 
 
 ## Requirements
 
@@ -29,7 +29,7 @@ Run either notebook from its first cell, in sequence:
 1. `notebooks/capm_10_stocks_250_day.ipynb` downloads adjusted prices for ten stocks and `^SP500TR`, calculates simple returns and excess returns, selects 250 complete common observations, estimates CAPM regressions with Newey–West HAC uncertainty, and runs residual diagnostics.
 2. `notebooks/capm_rolling_beta_5y.ipynb` uses the same stocks and return convention over 2021-11-03 to 2026-11-02, and compares 250- and 125-observation rolling betas on their overlapping dates.
 
-For example, the main notebook writes `outputs/results/capm_10_stocks_regression_results.csv` with alpha, beta, R-squared, confidence intervals, p-values, and residual checks. The rolling notebook writes beta time series, beta summaries, and a window-sensitivity table. Both notebooks display charts and tables as they run. The project also includes a PDF and editable Word report.
+For example, the main notebook writes `outputs/results/capm_10_stocks_regression_results.csv` with alpha, beta, R-squared, confidence intervals, p-values, and residual checks. The rolling notebook writes beta time series, beta summaries, and a window-sensitivity table. Both notebooks display charts and tables as they run. 
 
 ## Project structure
 
